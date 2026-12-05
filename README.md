@@ -1,6 +1,6 @@
 # Ročníkový projekt
 
-Můj ročníkový projekt se bude týkat navržení elektroinstalace pro menší dílnu a navržení jeho rozvaděče. Plánky budu  dělat v programu Cadkon Plus ke kterému dostanu přístup od mého bráchy a zároveň mě sním naučí a pomůže ze začátku. Dílnu si načrtnu a pak vytvořím realnný projekt v programu. Cílem celého ročníkového projektu je pro mě se naučit navrhovat elektroinstalace a zároveň se naučit s programem, který se mi bude hodit do budoucnosti. V první části tohoto projektu mám menší náčrtky půdorysu světel a zásuvek. Zjištěný potřebný materiál, který budu shánět všechen na https://share.google/RjnThKbidgd1XquIY (El-Kov) pro instalaci. Ohledně rozvaděče vše bude v ddruhé části.
+Můj ročníkový projekt se bude týkat navržení elektroinstalace pro menší dílnu a navržení jeho rozvaděče. Plánky budu  dělat v programu Cadkon Plus ke kterému dostanu přístup od mého bráchy a zároveň mě sním naučí a pomůže ze začátku. Dílnu si načrtnu a pak vytvořím realnný projekt v programu. Cílem celého ročníkového projektu je pro mě se naučit lépe navrhovat elektroinstalace a zároveň se naučit s programem, který se mi bude hodit do budoucnosti. V první části tohoto projektu mám menší náčrtky půdorysu světel a zásuvek. Zjištěný potřebný materiál, který budu shánět všechen na https://share.google/RjnThKbidgd1XquIY (El-Kov) pro instalaci. Ohledně rozvaděče vše bude v ddruhé části.
 
 ---
 
