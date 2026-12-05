@@ -15,7 +15,7 @@ Jelikož nemám přesní půdorys tak jsem si musel sám nějaký vytvořit. (ob
 
 ### Náčrtek osvětlení (obrázek2)
 Vše by se natáhlo v jednom přívodu kabelem CYKY J 3x1,5 a mezi vypínači 6+6 by se natáhl kabel CYKY O 3x1,5. Všechny vypínače budou ve výšce 120cm.
-- Okruhy světel
+- ### Okruhy světel
 - A a B - hlavní osvětlení celého prostoru s dvěma vypínačema (6+6) - Mají společné vypínače a jdou vypínat zvlášť.  (3 + 3 světel - 36W)
 - C - dvě světla nad ponkem (120cm - 30-40W) s vypínačem (5) - Světla jdou vypínat zvlášť.
 - D - světlo venku pod střechou bez vypínače na pohybové čidlo. (18W)
@@ -31,7 +31,7 @@ Vše by se natáhlo v jednom přívodu kabelem CYKY J 3x1,5 a mezi vypínači 6+
 
 ### Náčrtek zásuvek (obrázek3)
 Zásuvky budou taženy 8 okruhy Z1, Z2, Z3, Z4, Z5, Z6, MZ1, MZ2. Okruhy označené Z jsou jednofázové, taženy kabelem CYKY J 3x2,5 až na Z6 která bude sloužit pouze pro vrata do budoucna pro které by stačilo jenom 6A takže bude tažena kabelem CYKY J 3x1,5. Okruhy označené MZ jsou třífázové, taženy CYKY J 5x2,5.
-- Okruhy zásuvek
+- ### Okruhy zásuvek
 - Z1 - okruh se třemi zásuvkami vedle skříně a vrat. Zásuvka u vrat bude pod vipínačema ve výšce 60cm ostatní ve výšce 120cm.
 - Z2 - okruh se čtyřmi zásuvkami - jedna u rozvaděče, druhá u umyvadla 60cm od něj, třetí a čtvrtá u dveří zadního východu zásuvka u vypínačů bude pod nima ve výšce 60cm ostatní ve výšce 120cm.
 - Z3, Z4 a Z5 - tři okruhy po třech zásuvkách u ponku - Kvůli častému a velkému používání jsou okruhy zvlášť. Z4 má u sebe v rámečku vypínač. zásuvky jsou ve výšce 120cm.
@@ -46,40 +46,40 @@ Zásuvky budou taženy 8 okruhy Z1, Z2, Z3, Z4, Z5, Z6, MZ1, MZ2. Okruhy označe
 ---
 
 ## Materiál
-- zásuvky
+- ### zásuvky
 - https://www.elkov.cz/zasuvka-jednonasobna-s-ochrannym-kolikem-s-integrovanymi-clonkami-abb-tango-6619a-a06357-b-bila 
 - https://www.elkov.cz/abb-praktik-5518-2929-b-zasuvka-jednonasobna-s-vickem-ip44-bila
 - https://www.elkov.cz/zasuvka-jednonasobna-ip44-s-clonkami-s-vickem-abb-tango-6619a-a06997-b-bila
 - https://www.elkov.cz/zasuvka-dvojnasobna-s-ochrannymi-koliky-s-clonkami-s-natocenou-dutinou-abb-tango-5513a-c02357-b-bila
 - https://www.elkov.cz/nastenna-zasuvka-bals-1015-16a-400v-16a-2300v-5pol-ip44
 
-- kabely
+- ### kabely
 - https://www.elkov.cz/kabel-cyky-o-3x1-5-a
 - https://www.elkov.cz/kabel-cyky-j-3x2-5-c
 - https://www.elkov.cz/kabel-cyky-j-5x2-5-c
 - https://www.elkov.cz/kabel-cyky-j-3x1-5-c
 
-- rámečky
+- ### rámečky
 - https://www.elkov.cz/ramecek-jednonasobny-abb-tango-3901a-b10-b-bila
 - https://www.elkov.cz/ramecek-dvojnasobny-vodorovny-abb-tango-3901a-b20-b-bila
 - https://www.elkov.cz/ramecek-trojnasobny-vodorovny-abb-tango-3901a-b30-b-bila
 - https://www.elkov.cz/ramecek-ctyrnasobny-vodorovny-abb-tango-3901a-b40-b-bila
 
-- spínače
+- ### spínače
 - https://www.elkov.cz/spinac-bezsroubovy-razeni-6-6-5b-abb-3559-a52345
 - https://www.elkov.cz/spinac-bezsroubovy-c-1-abb-3559-a01345
 - https://www.elkov.cz/spinac-bezsroubovy-razeni-5-abb-3559-a05345
 - https://www.elkov.cz/kryt-spinace-abb-tango-3558a-a651-b-bila
 - https://www.elkov.cz/kryt-spinace-deleny-abb-tango-3558a-a652-b-bila
 
-- osvětlení
+- ### osvětlení
 - https://www.elkov.cz/prumyslove-led-svitidlo-trevos-prima-1-4ft-pc-6400-840-ml-38-5w-6050-lm-4000k-ip66-ip69-105251
 - https://www.elkov.cz/kanlux-svitidlo-led-varso-led-18w-nw-o-se-18w-1700lm-4000k-278-mm-pris-senzor-ip54-26981
 - https://www.elkov.cz/kanlux-svitidlo-stivi-led-36w-nw-o-4680lm-4000k-ip65-bila-35002
 - https://www.elkov.cz/panlux-svitidlo-led-olga-10w-4000k-1200lm-ip44-prisaz-bila-pn31300074
 - https://www.elkov.cz/led-reflektor-ledvance-fl-50-p-27w-41w-4000-lm-6000-lm-4000k-ip66-cerny
 
-- krabice do zdi a šrouby
+- ### krabice do zdi a šrouby
 - https://www.elkov.cz/kopos-krabice-univerzalni-ku-68-45_ka
 - https://www.elkov.cz/sroub-pro-montaz-nas-ramu-kopos-2-9x22
 
