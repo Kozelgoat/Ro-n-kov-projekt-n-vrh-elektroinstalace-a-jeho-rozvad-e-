@@ -47,10 +47,10 @@ Zásuvky budou taženy 8 okruhy Z1, Z2, Z3, Z4, Z5, Z6, MZ1, MZ2. Okruhy označe
 
 ## Materiál
 - ### zásuvky
-- jednoduchá zásuvka 3x ABB Tango  - https://www.elkov.cz/zasuvka-jednonasobna-s-ochrannym-kolikem-s-integrovanymi-clonkami-abb-tango-6619a-a06357-b-bila
+- jednoduchá zásuvka 3x ABB Tango IP40 - https://www.elkov.cz/zasuvka-jednonasobna-s-ochrannym-kolikem-s-integrovanymi-clonkami-abb-tango-6619a-a06357-b-bila
 - jednoduchá zásuvka pro budoucí vrata 1x ABB Praktik IP44 - https://www.elkov.cz/abb-praktik-5518-2929-b-zasuvka-jednonasobna-s-vickem-ip44-bila
 - jednoduchá zásuvka s víčkem u ponku 9x ABB Tango IP44 - https://www.elkov.cz/zasuvka-jednonasobna-ip44-s-clonkami-s-vickem-abb-tango-6619a-a06997-b-bila
-- dvojitá zásuvka 4x ABB Tango - https://www.elkov.cz/zasuvka-dvojnasobna-s-ochrannymi-koliky-s-clonkami-s-natocenou-dutinou-abb-tango-5513a-c02357-b-bila
+- dvojitá zásuvka 4x ABB Tango IP40 - https://www.elkov.cz/zasuvka-dvojnasobna-s-ochrannymi-koliky-s-clonkami-s-natocenou-dutinou-abb-tango-5513a-c02357-b-bila
 - třífázová zásuvka 2x BALS 16A IP44 - https://www.elkov.cz/nastenna-zasuvka-bals-1015-16a-400v-16a-2300v-5pol-ip44
 ---
 - ### kabely
@@ -60,18 +60,19 @@ Zásuvky budou taženy 8 okruhy Z1, Z2, Z3, Z4, Z5, Z6, MZ1, MZ2. Okruhy označe
 - kabel ke světlům a vypínačům + k zásuvce na stropě pro budoucí vrata - https://www.elkov.cz/kabel-cyky-j-3x1-5-c
 ---
 - ### rámečky
-- vše bude Tango od ABB
+- vše bude Tango od ABB.
 - jednoduchý rámeček 2x - https://www.elkov.cz/ramecek-jednonasobny-abb-tango-3901a-b10-b-bila
 - dvoj rámeček 2x - https://www.elkov.cz/ramecek-dvojnasobny-vodorovny-abb-tango-3901a-b20-b-bila
 - troj rámeček 2x - https://www.elkov.cz/ramecek-trojnasobny-vodorovny-abb-tango-3901a-b30-b-bila
 - čtyř rámeček 1x - https://www.elkov.cz/ramecek-ctyrnasobny-vodorovny-abb-tango-3901a-b40-b-bila
 
 - ### spínače
-- https://www.elkov.cz/spinac-bezsroubovy-razeni-6-6-5b-abb-3559-a52345
-- https://www.elkov.cz/spinac-bezsroubovy-c-1-abb-3559-a01345
-- https://www.elkov.cz/spinac-bezsroubovy-razeni-5-abb-3559-a05345
-- https://www.elkov.cz/kryt-spinace-abb-tango-3558a-a651-b-bila
-- https://www.elkov.cz/kryt-spinace-deleny-abb-tango-3558a-a652-b-bila
+- Vše bude Tango od ABB.
+- vypínač č.6+6 2x - https://www.elkov.cz/spinac-bezsroubovy-razeni-6-6-5b-abb-3559-a52345
+- vypínač č.1 2x - https://www.elkov.cz/spinac-bezsroubovy-c-1-abb-3559-a01345
+- vypínač č.5 1x - https://www.elkov.cz/spinac-bezsroubovy-razeni-5-abb-3559-a05345
+- klapka pro vypínač jednoduchá 2x - https://www.elkov.cz/kryt-spinace-abb-tango-3558a-a651-b-bila
+- klapka pro vypínač dvojitá 3x - https://www.elkov.cz/kryt-spinace-deleny-abb-tango-3558a-a652-b-bila
 
 - ### osvětlení
 - https://www.elkov.cz/prumyslove-led-svitidlo-trevos-prima-1-4ft-pc-6400-840-ml-38-5w-6050-lm-4000k-ip66-ip69-105251
