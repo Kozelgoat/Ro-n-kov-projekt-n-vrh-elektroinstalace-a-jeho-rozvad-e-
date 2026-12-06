@@ -47,23 +47,24 @@ Zásuvky budou taženy 8 okruhy Z1, Z2, Z3, Z4, Z5, Z6, MZ1, MZ2. Okruhy označe
 
 ## Materiál
 - ### zásuvky
-- https://www.elkov.cz/zasuvka-jednonasobna-s-ochrannym-kolikem-s-integrovanymi-clonkami-abb-tango-6619a-a06357-b-bila 
-- https://www.elkov.cz/abb-praktik-5518-2929-b-zasuvka-jednonasobna-s-vickem-ip44-bila
-- https://www.elkov.cz/zasuvka-jednonasobna-ip44-s-clonkami-s-vickem-abb-tango-6619a-a06997-b-bila
-- https://www.elkov.cz/zasuvka-dvojnasobna-s-ochrannymi-koliky-s-clonkami-s-natocenou-dutinou-abb-tango-5513a-c02357-b-bila
-- https://www.elkov.cz/nastenna-zasuvka-bals-1015-16a-400v-16a-2300v-5pol-ip44
-
+- jednoduchá zásuvka 3x ABB Tango  - https://www.elkov.cz/zasuvka-jednonasobna-s-ochrannym-kolikem-s-integrovanymi-clonkami-abb-tango-6619a-a06357-b-bila
+- jednoduchá zásuvka pro budoucí vrata 1x ABB Praktik IP44 - https://www.elkov.cz/abb-praktik-5518-2929-b-zasuvka-jednonasobna-s-vickem-ip44-bila
+- jednoduchá zásuvka s víčkem u ponku 9x ABB Tango IP44 - https://www.elkov.cz/zasuvka-jednonasobna-ip44-s-clonkami-s-vickem-abb-tango-6619a-a06997-b-bila
+- dvojitá zásuvka 4x ABB Tango - https://www.elkov.cz/zasuvka-dvojnasobna-s-ochrannymi-koliky-s-clonkami-s-natocenou-dutinou-abb-tango-5513a-c02357-b-bila
+- třífázová zásuvka 2x BALS 16A IP44 - https://www.elkov.cz/nastenna-zasuvka-bals-1015-16a-400v-16a-2300v-5pol-ip44
+---
 - ### kabely
-- https://www.elkov.cz/kabel-cyky-o-3x1-5-a
-- https://www.elkov.cz/kabel-cyky-j-3x2-5-c
-- https://www.elkov.cz/kabel-cyky-j-5x2-5-c
-- https://www.elkov.cz/kabel-cyky-j-3x1-5-c
-
+- kabel mezi vypínači 6+6 (schodišťák) - https://www.elkov.cz/kabel-cyky-o-3x1-5-a
+- kabel k zásuvkám - https://www.elkov.cz/kabel-cyky-j-3x2-5-c
+- kabel k třífázové zásuvce - https://www.elkov.cz/kabel-cyky-j-5x2-5-c
+- kabel ke světlům a vypínačům + k zásuvce na stropě pro budoucí vrata - https://www.elkov.cz/kabel-cyky-j-3x1-5-c
+---
 - ### rámečky
-- https://www.elkov.cz/ramecek-jednonasobny-abb-tango-3901a-b10-b-bila
-- https://www.elkov.cz/ramecek-dvojnasobny-vodorovny-abb-tango-3901a-b20-b-bila
-- https://www.elkov.cz/ramecek-trojnasobny-vodorovny-abb-tango-3901a-b30-b-bila
-- https://www.elkov.cz/ramecek-ctyrnasobny-vodorovny-abb-tango-3901a-b40-b-bila
+- vše bude Tango od ABB
+- jednoduchý rámeček 2x - https://www.elkov.cz/ramecek-jednonasobny-abb-tango-3901a-b10-b-bila
+- dvoj rámeček 2x - https://www.elkov.cz/ramecek-dvojnasobny-vodorovny-abb-tango-3901a-b20-b-bila
+- troj rámeček 2x - https://www.elkov.cz/ramecek-trojnasobny-vodorovny-abb-tango-3901a-b30-b-bila
+- čtyř rámeček 1x - https://www.elkov.cz/ramecek-ctyrnasobny-vodorovny-abb-tango-3901a-b40-b-bila
 
 - ### spínače
 - https://www.elkov.cz/spinac-bezsroubovy-razeni-6-6-5b-abb-3559-a52345
