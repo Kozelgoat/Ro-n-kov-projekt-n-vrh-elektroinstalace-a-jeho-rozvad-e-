@@ -53,7 +53,8 @@ Zásuvky budou taženy 8 okruhy Z1, Z2, Z3, Z4, Z5, Z6, MZ1, MZ2. Okruhy označe
 - třífázová zásuvka 2x BALS 16A IP44 - https://www.elkov.cz/nastenna-zasuvka-bals-1015-16a-400v-16a-2300v-5pol-ip44
 ---
 - ### kabely
-  
+
+- kabely se potáhnou pod omítkou 
 - kabel mezi vypínači 6+6 (schodišťák) - https://www.elkov.cz/kabel-cyky-o-3x1-5-a
 - kabel k zásuvkám - https://www.elkov.cz/kabel-cyky-j-3x2-5-c
 - kabel k třífázové zásuvce - https://www.elkov.cz/kabel-cyky-j-5x2-5-c
