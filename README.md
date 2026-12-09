@@ -117,6 +117,11 @@ obrázek3
 
 ---
 
+## Závěr
+V první části bylo pouze rozvržení a sehnání vhodného materiálu, ale i tak během vypracování projektu jsem se naučil pořádně a lépe rozvrhnout zásuvky a světla v místnosti (dílně). Zároveň jsem zjistil že existují rádiový a infračervený snímače pohybu u světel a zjistil si jaký je mezi nimi rozdíl. 
+
+---
+
 ## Citace
 
  KOZEL, Tobiáš. Elektroinstalace: Navržení dílny. Online, Elektrotechnika. Dobruška: SPŠ El-It, Průmyslová škola Elektrotechniky a IT, Dobruška, 2026/27. Dostupné z: https://github.com/Kozelgoat/Ro-n-kov-projekt-n-vrh-elektroinstalace-a-jeho-rozvad-e-/edit/main/README.md. [cit. 2026-12-07]. Poděkování - Tímto chci poděkovat mému tátovi M. Kozlovy a mému bráchovi M. Kozlovy za pomoc při projektu a propůjčení údajů k programu Cadkon Plus.
