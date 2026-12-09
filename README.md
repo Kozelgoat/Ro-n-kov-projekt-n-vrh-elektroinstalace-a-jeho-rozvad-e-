@@ -9,6 +9,7 @@ Můj ročníkový projekt se bude týkat navržení elektroinstalace pro menší
 Jelikož nemám přesní půdorys tak jsem si musel sám nějaký vytvořit. (obrázek1)  Do půdorysu budu pak vše zakreslovat. Dílna je o rozměrech 4m x 8m.
 
 <img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/5190ba1c-92f9-49ed-881e-97bc221419d3" />
+obrázek1
 
 ---
 
@@ -24,6 +25,7 @@ Vše by se natáhlo v jednom přívodu kabelem CYKY J 3x1,5 a mezi vypínači 6+
 - G - reflektor pro případ práce za tmy před vraty s vypínačem (1) (21-48W)
 
 <img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/863499df-24b4-47c2-b90b-7b0a5671b8be" />
+obrázek2
 
 ---
 
@@ -39,6 +41,7 @@ Zásuvky budou taženy 8 okruhy Z1, Z2, Z3, Z4, Z5, Z6, MZ1, MZ2. Okruhy označe
 - MZ2 - třífázová zásuvka u ponku ve výšce 120cm
 
 <img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/8a004d20-8225-421f-ba69-b3240bceb0e2" />
+obrázek3
  
 ---
 
@@ -122,7 +125,7 @@ Zásuvky budou taženy 8 okruhy Z1, Z2, Z3, Z4, Z5, Z6, MZ1, MZ2. Okruhy označe
 
 ### Zdroje
 - https://share.google/m6Qyw9472674aBVyG (OEZ Letohrad)
-- https://share.google/RjnThKbidgd1XquIY(El-Kov)
+- https://share.google/RjnThKbidgd1XquIY (El-Kov)
 - https://gemini.google.com/app?hl=cs&pli=1 (Gemini)
 - https://grok.com (Grok Ai)
 - https://www.citacepro.com/dok/k6brrejushDxHyGE?kontrola=1 (citace)
