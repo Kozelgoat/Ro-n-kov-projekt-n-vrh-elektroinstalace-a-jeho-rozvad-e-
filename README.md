@@ -118,6 +118,9 @@ obrázek3
 ---
 ## Normy 
 Každá elektroinstalce se řídí nějakýma normama bez kterých by nemohla projít revizí. Zde jsem si našel tři, které jsem použil a sám už jsem je nějakým způsobem znal z praxe.
+- ČSN 33 2130 ed. 4   pro umyvadlo
+- ČSN 33 2130 ed. 4   pro umístění v dílně
+- ČSN 33 2000-5-52   průřez pro vodiče
 
 ---
 
