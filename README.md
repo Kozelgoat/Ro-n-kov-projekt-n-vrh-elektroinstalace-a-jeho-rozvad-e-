@@ -60,7 +60,7 @@ obrázek3
 ---
 
 - ### kabely
-- kabely se potáhnou pod omítkou
+  kabely se potáhnou pod omítkou
   
   |využití|název|odkaz|
   |---|---|---|
@@ -72,7 +72,7 @@ obrázek3
 ---
 
 - ### rámečky
-- vše bude Tango od ABB.
+  vše bude Tango od ABB.
   
   |typ|počet|odkaz|
   |---|---|---|
@@ -84,7 +84,7 @@ obrázek3
 ---
 
 - ### spínače
-- Vše bude Tango od ABB.
+ Vše bude Tango od ABB.
   
   |typ|počet|odkaz|
   |---|---|---|
@@ -116,23 +116,21 @@ obrázek3
   |šroubky do krabic|https://www.elkov.cz/sroub-pro-montaz-nas-ramu-kopos-2-9x22|
 
 ---
+## Normy 
+Každá elektroinstalce se řídí nějakýma normama bez kterých by nemohla projít revizí. Zde jsem si našel tři, které jsem použil a sám už jsem je nějakým způsobem znal z praxe.
+
+---
 
 ## Závěr
 V první části bylo pouze rozvržení a sehnání vhodného materiálu, ale i tak během vypracování projektu jsem se naučil pořádně a lépe rozvrhnout zásuvky a světla v místnosti (dílně). Zároveň jsem zjistil že existují rádiový a infračervený snímače pohybu u světel a zjistil si jaký je mezi nimi rozdíl. 
 
 ---
 
-## Citace
+### Citace
+Gemini AI. Online. Gemini. 2023. Dostupné z: https://gemini.google.com/app/b2be6a022952bfe4. [cit. 2026-12-10].
 
- KOZEL, Tobiáš. Elektroinstalace: Navržení dílny. Online, Elektrotechnika. Dobruška: SPŠ El-It, Průmyslová škola Elektrotechniky a IT, Dobruška, 2026/27. Dostupné z: https://github.com/Kozelgoat/Ro-n-kov-projekt-n-vrh-elektroinstalace-a-jeho-rozvad-e-/edit/main/README.md. [cit. 2026-12-07]. Poděkování - Tímto chci poděkovat mému tátovi M. Kozlovy a mému bráchovi M. Kozlovy za pomoc při projektu a propůjčení údajů k programu Cadkon Plus.
- 
 ---
 
-### Zdroje
-- https://share.google/m6Qyw9472674aBVyG (OEZ Letohrad)
-- https://share.google/RjnThKbidgd1XquIY (El-Kov)
-- https://gemini.google.com/app?hl=cs&pli=1 (Gemini)
-- https://grok.com (Grok Ai)
-- https://www.citacepro.com/dok/k6brrejushDxHyGE?kontrola=1 (generátor citací)
+
 
 
