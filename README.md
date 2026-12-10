@@ -130,8 +130,10 @@ V první části bylo pouze rozvržení a sehnání vhodného materiálu, ale i 
 ---
 
 ### Citace
-Gemini AI. Online. Gemini. 2023. Dostupné z: https://gemini.google.com/app/b2be6a022952bfe4. [cit. 2026-12-10].
-
+1. Gemini AI. Online. Gemini. 2023. Dostupné z: https://gemini.google.com/app/b2be6a022952bfe4. [cit. 2026-12-10].
+2. ČSN 33 2130 ed. 4. Elektrické instalace nízkého napětí – Vnitřní elektrické rozvody. Praha: Česká agentura pro standardizaci, 2024. Třídicí znak 33 2130 [cit. 2026-12-10].
+3. ČSN 33 2000-5-52 ed. 2. Elektrické instalace nízkého napětí – Část 5-52: Výběr a stavba elektrických zařízení – Elektrická vedení. Praha: Úřad pro technickou normalizaci, metrologii a státní zkušebnictví, 2012. Třídicí znak 33 2000 [cit. 2026-12-10].
+   
 ---
 
 
