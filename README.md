@@ -98,7 +98,7 @@ obrázek3
 
 - ### osvětlení
 
-  |využití|počet|výrobce a název|IP|světelný|výkon|odkaz|
+  |využití|počet|výrobce a název|IP|světelný rozsah|výkon|odkaz|
   |---|---|---|---|---|---|---|
   |světlo nad ponk|2x|Trevos Prima|IP66|4000K|38,5W|https://www.elkov.cz/prumyslove-led-svitidlo-trevos-prima-1-4ft-pc-6400-840-ml-38-5w-6050-lm-4000k-ip66-ip69-105251|
   |světlo ke vchodům ven s infračerveným snímačem pohybu|2x|Kanlux Varso|IP54|4000K|18W|https://www.elkov.cz/kanlux-svitidlo-led-varso-led-18w-nw-o-se-18w-1700lm-4000k-278-mm-pris-senzor-ip54-26981|
@@ -133,6 +133,6 @@ V první části bylo pouze rozvržení a sehnání vhodného materiálu, ale i 
 - https://share.google/RjnThKbidgd1XquIY (El-Kov)
 - https://gemini.google.com/app?hl=cs&pli=1 (Gemini)
 - https://grok.com (Grok Ai)
-- https://www.citacepro.com/dok/k6brrejushDxHyGE?kontrola=1 (citace)
+- https://www.citacepro.com/dok/k6brrejushDxHyGE?kontrola=1 (generátor citací)
 
 
